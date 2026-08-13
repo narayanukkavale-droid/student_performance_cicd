@@ -1,0 +1,7 @@
+flask #webframe work
+pandas
+scikit-learn
+joblib  #use to save model and call the model 
+pytest #for testing the python code automatically
+
+
